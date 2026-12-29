@@ -1,6 +1,12 @@
-# E-calc · Number systems in C++
+# E-calc · Number System Calculator
 
 A Windows console calculator for working with binary, octal, hexadecimal and floating-point values. The code separates the menu, input handling, numeric representation and calculations.
+
+**Technology stack** · C++, Visual Studio 2019, MSBuild, Windows console
+
+## How it works
+
+The menu captures the operation, the reader handles input and the number class represents values for the calculator. Following one conversion through those classes shows where input handling ends and the calculation begins.
 
 ## Build in Visual Studio
 
