@@ -1,13 +1,17 @@
-# Calculator-for-Electronic-
+# E-calc · Number systems in C++
 
-The topic of my project was to design a simple calculator for electronics and computer scientists with specific functionality 
-outlined in the task instructions, which included the ability to switch between number systems such as binary, hexadecimal, octal, 
-and floating-point.The project consists of:
+A Windows console calculator for working with binary, octal, hexadecimal and floating-point values. The code separates the menu, input handling, numeric representation and calculations.
 
-Division into class systems and functions that implement the calculator's operations.
-A simple command-line interface for the user.
-The entire project was developed using Visual Studio 2019 for the Windows operating system.
+## Build in Visual Studio
+
+Open [E-calc.sln](E-calc.sln) in Visual Studio 2019 with the C++ desktop workload. Build the solution and launch the console application.
+
+The solution selects [E-calc/E-calc.vcxproj](E-calc/E-calc.vcxproj). Follow [the entry point](E-calc/E-calc.cpp) into [Menu](E-calc/Menu.cpp), [Reader](E-calc/Reader.cpp), [Number](E-calc/Number.cpp) and [Calculator](E-calc/Calculator.cpp). The [standalone copy](archive/standalone/) preserves the alternative project files.
+
+## Project photos and diagrams
 
 ![image](https://github.com/kkkasprzyk/Calculator-for-Electronic-/assets/56090710/91097b1c-2cb9-4f3b-beea-aca4b5a1986a)
+
 ![image](https://github.com/kkkasprzyk/Calculator-for-Electronic-/assets/56090710/15686fee-ff9c-427e-aa30-3be70828bd69)
+
 ![image](https://github.com/kkkasprzyk/Calculator-for-Electronic-/assets/56090710/e2f00c1e-28b5-4097-8c74-1926bd43da3e)
